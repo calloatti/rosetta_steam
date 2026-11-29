@@ -2240,7 +2240,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3799249240	ResourceBalance.ResourceBalance		Resource Balance	Resource Balance	1.0.0	1.1.0.2	eMka.ModSettings	1.1.1.0		
 3800089742	CaseBacon.SupplyAlert		Supply Alert	Supply Alert	1.0.0.0	1.1.2.0	eMka.GoodsStatistics	1.1.2.0		
 3800089742	CaseBacon.SupplyAlert		Supply Alert	Supply Alert	1.0.0.0	1.1.2.0	eMka.ModSettings	1.0.6.0		
-3800259076	SpeedChangeByHaze		Speed Change By Haze	Speed Change By Haze	1.0.0.0	1.1.0.0				
+3800259076	SpeedChangeByHaze		Speed Change By Haze	Speed Change By Haze	1.1.0.0	1.1.0.0				
 3801036916	northforge.solarpanel	version-1.0	Northforge - Solar Panel	Northforge - Solar Panel	1.0.2	1.1.0.0			northforge.core	
 3801236270	Local.WorkplacePriorityManager		Workplace Priority Manager	Workplace Priority Manager	1.2.0	1.0.0.0				
 3801376937	LadderJsonMod	version-1.0	Ladder JSON Mod	Ladder JSON Mod	1.0.0.2	1.0.0.0	Tobbert.Ladder	1.0.0.1		
@@ -2529,7 +2529,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3837511808	ArkonWarrior.PlatformWorks		PlatformWorks	PlatformWorks	0.3.16	1.0.0.0	Harmony	2.4.1		
 3837511954	ArkonWarrior.StairWorks		StairWorks	StairWorks	0.1.26	1.0.0.0	Harmony	2.4.1		
 3837512204	ArkonWarrior.TimberWorks		TimberWorks Complete	TimberWorks Complete	0.4.7	1.0.0.0	Harmony	2.4.1		
-3837719134	Spiritveil.MVP		灵溪宗 · 修仙海狸 (Spiritveil Clan)	灵溪宗 · 修仙海狸 (Spiritveil Clan)BETA	0.11	1.1.0.0	Harmony	2.4.1		
+3837719134	Spiritveil.MVP		灵溪宗 · 修仙海狸 (Spiritveil Clan)	灵溪宗 · 修仙海狸 (Spiritveil Clan)	0.12	1.1.0.0	Harmony	2.4.1		
 3837823563	CargoZipline		Cargo Zipline & Tubeway	Cargo Zipline & Tubeway	0.7.4	1.1.2.8				
 3838016132	Glass.GlassBlock		Glass	Glass	0.3	1.0.0.0	eMka.ModSettings	1.1.1.0		
 3838016132	Glass.GlassBlock		Glass	Glass	0.3	1.0.0.0	Harmony	2.4.1		
@@ -2634,3 +2634,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3846721390	Oiltanker.ShowMeTheActivations	version-1.1	Show Me the Activations	Show Me the Activations	1.0.0	1.1.1	eMka.ModSettings	1.1.1.0		
 3847044310	othermod.DeepWell		Deep Well	Deep Well	0.1.0	1.1.0.0				
 3847144666	FoodWaterForecast		粮水余量预测 (Food & Water Forecast)	Food & Water Forecast(粮水余量预测)	0.01	1.1.0.0	Harmony	2.4.1		
+3847589413	DroneDelivery		TimberDrones	TimberDrones	0.5.0	1.1.2.0	Harmony	2.4.1		
+3847589413	DroneDelivery		TimberDrones	TimberDrones	0.5.0	1.1.2.0	eMka.ModSettings			
+3847665395	CullingCost	version-1.1	Culling Has a Cost	Culling Has a Cost	0.2.0	1.1.0.0	Harmony			
+3847665395	CullingCost	version-1.1	Culling Has a Cost	Culling Has a Cost	0.2.0	1.1.0.0	eMka.ModSettings			
