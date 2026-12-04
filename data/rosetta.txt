@@ -2485,7 +2485,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3833349246	Rockmandew.VerticalFarming		Vertical Farming	Vertical Farming	0.1.19.4	1.1.2.8	Harmony	2.4.1		
 3833349246	Rockmandew.VerticalFarming		Vertical Farming	Vertical Farming	0.1.19.4	1.1.2.8			Emberpelts	
 3833349246	Rockmandew.VerticalFarming		Vertical Farming	Vertical Farming	0.1.19.4	1.1.2.8			LeafCoats	
-3833445667	BeaverDiary		Beaver Diary	Beaver Diary	1.1	1.1.0.0	eMka.ModSettings	1.1.1.0		
+3833445667	BeaverDiary		Beaver Diary	Beaver Diary	1.2	1.1.0.0	eMka.ModSettings	1.1.1.0		
 3833452669	BeaverCarts		Beaver Carts	Beaver Carts	0.6.0	1.1.2.8				
 3833473083	archipelago	version-1.1	Archipelago	Archipelago	1.1.0-0.2.0	1.1.0.0	Harmony			
 3833473083	archipelago	version-1.1	Archipelago	Archipelago	1.1.0-0.2.0	1.1.0.0			beaverbuddies	
