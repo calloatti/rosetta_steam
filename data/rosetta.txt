@@ -469,7 +469,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3346318229	Emberpelts	version-1.0	Emberpelts	Emberpelts	1.0.13.2	1.0.12.0			Lapantouflemagic.1x1x2Storage	
 3346318229	Emberpelts	version-1.1	Emberpelts	Emberpelts	1.1.2.7	1.1.1.0	BobingaboutScriptPack	1.1.2.5		
 3346318229	Emberpelts	version-1.1	Emberpelts	Emberpelts	1.1.2.7	1.1.1.0			Lapantouflemagic.1x1x2Storage	
-3346918947	Timberborn.universal.Translate		zzz Mods Universal Translate	Mods Universal Translate	2026.12.30	0.1				
+3346918947	Timberborn.universal.Translate		zzz Mods Universal Translate	Mods Universal Translate	2026.12.40	0.1				
 3348036578	hamsterwk.more-chinese-name		更多中文命名池（MoreChineseNameForBeavers）	更多中文命名池（MoreChineseNameForBeavers）	1.1	0.6.0.0				
 3357125391	KnatteAnka.damdecoration_decorationextention	version-0.6	DamDecorations_DecorationExtention	DamDecorations_DecorationExtention	3.0.3	0.6.5.0	KnatteAnka.damdecoration	0.3.0.0		
 3357125391	KnatteAnka.damdecoration_decorationextention	version-0.6	DamDecorations_DecorationExtention	DamDecorations_DecorationExtention	3.0.3	0.6.5.0	KnatteAnka.Materials	1.0.2		
@@ -574,7 +574,6 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3374011054	eMka.Minimap	version-1.1	Minimap	Minimap	1.1.1.0	1.1.1.0	eMka.ModSettings	1.0.7.0		
 3374011054	eMka.Minimap	version-0.7.9	Minimap	Minimap	0.7.9.2	0.7.9.2	eMka.ModSettings	0.7.0.0		
 3376054351	Darquaise.pineresin_is_fluid		Pine Resin is a fluid	Pine Resin is a fluid	1.0.0	1.1.0.0				
-3376086227	Darquaise.bots_also_eat		Bots also Eat	Bots also Eat	0.1.0	0.6.6.1				
 3377422105	Cordial.Mods.DeleteThatThing	version-0.7.8.0	Delete That Thing	Delete That Thing	0.7.0.2	0.7.4.2	TimberApi	0.7.12.1		
 3377422105	Cordial.Mods.DeleteThatThing	version-0.7.8.0	Delete That Thing	Delete That Thing	0.7.0.2	0.7.4.2	TimberApi.UIBuilder	1.0.0.1		
 3377422105	Cordial.Mods.DeleteThatThing	version-0.6	Delete That Thing	Delete That Thing	0.1.0	0.6.7.0	TimberApi	0.7.8.0		
@@ -2267,7 +2266,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3805047229	DecoMore		DecoMore 1.1 fixed	DecoMore 1.1 fixed	1.0.0.0	1.0.0.0				
 3805229613	Kanzey.ToolbarHotkey		Toolbar Hotkey	Toolbar Hotkey	0.1	1.1.0.0				
 3805529675	Barbara.MeadowLoopRide		Meadow Loop Ride	Meadow Loop Ride	1.0.16	1.1.2.4	grauschweif.materials	2.3.2		
-3805903521	Walky.FolktailsPlus		Folktails+	Folktails+	0.40	1.1.0.0				
+3805903521	Walky.FolktailsPlus		Folktails+	Folktails+	0.41	1.1.0.0				
 3806336107	Calloatti.FlatBanner	version-1.1	Flat Banner	Flat Banner	1.0.4	1.1.2.4	Harmony			
 3806336107	Calloatti.FlatBanner	Version-1.1	Flat Banner	Flat Banner	1.0.2	1.1.2.4	Harmony			
 3806673431	TailsAndBanners.MessyTailsCorePack		Messy Tails Core Pack	Messy Tails Core Pack	0.1	1.0.0.0				
@@ -2461,6 +2460,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3831224706	Vextryyn.CompactWaterTurbinePatch	version-1.1	Compact Water Turbine Emberpelts and LeafCoats Patch	Compact Water Turbine Emberpelts and LeafCoats Patch	1.0.0	1.1.2.4	Calloatti.CompactWaterTurbine	1.7.2		
 3831224706	Vextryyn.CompactWaterTurbinePatch	version-1.1	Compact Water Turbine Emberpelts and LeafCoats Patch	Compact Water Turbine Emberpelts and LeafCoats Patch	1.0.0	1.1.2.4	Emberpelts	1.1.2.4		
 3831224706	Vextryyn.CompactWaterTurbinePatch	version-1.1	Compact Water Turbine Emberpelts and LeafCoats Patch	Compact Water Turbine Emberpelts and LeafCoats Patch	1.0.0	1.1.2.4	LeafCoats	1.0.0		
+3831231040	Titan.JapaneseLevee		Japanese Levee	Japanese Levee	0.13.1	1.1.2.8	ModdableToolGroups			
 3831353151	Claudeiverse.FastTime		Fast Time	Fast Time	1.2.0	1.0.0.0				
 3831353604	Claudeiverse.PerformanceTweaks		Performance Tweaks	Performance Tweaks	1.1.0	1.0.0.0				
 3831422856	Local.Hotels		旅馆 / Hotels	旅馆 / Hotels	0.1.3	1.1.2.8				
@@ -2482,6 +2482,9 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3832893232	timberperf	version-1.1	Timber Perf	Timber Perf	1.1.0-1.0.0	1.1.0.0			beaverbuddies	
 3832893232	timberperf	version-1.1	Timber Perf	Timber Perf	1.1.0-1.0.0	1.1.0.0			archipelago	
 3833041913	Effy.ReducePlatformCost		Platform needs 4 planks	Platform needs 4 planks	0.1.1	1.0.0.0				
+3833219546	Titan.JapaneseHousing		Japanese Housing	Japanese Housing	0.9.3	1.1.2.7	ModdableToolGroups			
+3833222532	Titan.StoneFloodgate.Test		Japanese Stone Waterworks	Japanese Stone Waterworks	0.3.2	1.1.2.8	Titan.JapaneseLevee			
+3833222532	Titan.StoneFloodgate.Test		Japanese Stone Waterworks	Japanese Stone Waterworks	0.3.2	1.1.2.8	ModdableToolGroups			
 3833349246	Rockmandew.VerticalFarming		Vertical Farming	Vertical Farming	0.1.19.4	1.1.2.8	Harmony	2.4.1		
 3833349246	Rockmandew.VerticalFarming		Vertical Farming	Vertical Farming	0.1.19.4	1.1.2.8			Emberpelts	
 3833349246	Rockmandew.VerticalFarming		Vertical Farming	Vertical Farming	0.1.19.4	1.1.2.8			LeafCoats	
@@ -2506,8 +2509,10 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3835418339	BobingaboutBeaverFactionPopulationStatistics	version-1.1	Beaver Faction Population Statistics	Beaver Faction Population Statistics	1.1.2.0	1.1.0.0	Harmony			
 3835434644	MechanicalWaterPump		Mechanical Water Pump	Mechanical Water Pump	0.2.5	1.1.0.0				
 3835527497	TailsAndBanners.PolskaPack		POLSKA PACK	POLSKA PACK	0.1	1.0.0.0				
+3835769849	Titan.JapaneseButtresses		Dam Buttresses	Dam Buttresses	1.6.0	1.1.2.8	ModdableToolGroups			
 3835783155	Timberborn.ARandomDiamond.FoodStallModify		Food Stall Modifier	Food Stall Modifier	1.0.0.0	1.0.0.0	Timberborn.ARandomDiamond.FoodStall			
 3835783155	Timberborn.ARandomDiamond.FoodStallModify		Food Stall Modifier	Food Stall Modifier	1.0.0.0	1.0.0.0			Timberborn.ARandomDiamond.FoodStall	
+3835800501	Titan.JapaneseResidentialWalls		Japanese Decorations	Japanese Decorations	0.3.0	1.1.2.8	ModdableToolGroups			
 3836039641	SteamEngineExpansion		Steam Engine Expansion	Steam Engine Expansion — 12 worker-free steam engines for Folktails & Iron Teeth	0.1.0	1.1.0.0				
 3836481333	ice_cracked.DemolitionPlus		Demolition Plus	Demolition Plus	1.1.0	1.1.0.0	Harmony	2.4.1		
 3836659699	EEC.ProjetoGenese		Projeto Gênese	Projeto Gênese	1.0.4	1.1.2.8	Harmony			
@@ -2527,8 +2532,10 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3837823563	CargoZipline		Cargo Zipline & Tubeway	Cargo Zipline & Tubeway	0.7.8	1.1.2.8				
 3838016132	Glass.GlassBlock		Glass	Glass	0.3	1.0.0.0	eMka.ModSettings	1.1.1.0		
 3838016132	Glass.GlassBlock		Glass	Glass	0.3	1.0.0.0	Harmony	2.4.1		
-3838095434	MadreBobry	version-1.1	Smart Beavers	Smart Beavers	1.5.1	1.1.0.0	Harmony	2.0.0		
-3838095434	MadreBobry	version-1.1	Smart Beavers	Smart Beavers	1.5.1	1.1.0.0	eMka.ModSettings	1.1.0.0		
+3838063747	Titan.JapaneseStorage		Japanese Storage Collection	Japanese Storage Collection	0.3.2	1.1.2.7	Harmony			
+3838063747	Titan.JapaneseStorage		Japanese Storage Collection	Japanese Storage Collection	0.3.2	1.1.2.7	ModdableToolGroups			
+3838095434	MadreBobry	version-1.1	Smart Beavers	Smart Beavers	1.5.2	1.1.0.0	Harmony	2.0.0		
+3838095434	MadreBobry	version-1.1	Smart Beavers	Smart Beavers	1.5.2	1.1.0.0	eMka.ModSettings	1.1.0.0		
 3838695858	JigglyPanda.Pandaborn		Pandaborn	Pandaborn - Panda Reskin	7.0.0	1.0.0.0			eMka.ModSettings	
 3838700481	Panda.PopulationControl		Population Control	Population Control	1.0.0	1.0.0.0	Harmony			
 3839115040	ModdableAlternativeBuildingStyle	version-1.1	Moddable Alternative Building Style	Moddable Alternative Building Style	11.0.0	1.1.1	ModdableTimberborn			
@@ -2546,6 +2553,9 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3839812698	Lucas.AjustesMWP		Ajustes da Bomba Mecânica	Mechanical Water Pump Tweaks (Ajustes da Bomba Mecânica)	1.2.0	1.1.0.0	Harmony			
 3839812698	Lucas.AjustesMWP		Ajustes da Bomba Mecânica	Mechanical Water Pump Tweaks (Ajustes da Bomba Mecânica)	1.2.0	1.1.0.0	MechanicalWaterPump			
 3839812698	Lucas.AjustesMWP		Ajustes da Bomba Mecânica	Mechanical Water Pump Tweaks (Ajustes da Bomba Mecânica)	1.2.0	1.1.0.0			TimberPipes	
+3839958941	Titan.JapaneseWaterworks		Japanese Waterworks	Japanese Waterworks	0.1.0	1.1.2.8				
+3839959412	Titan.JapaneseIndustrial		Japanese Industrial	Japanese Industrial	0.2.0	1.1.2.8				
+3839959761	Titan.JapaneseFarmhouse		Japanese Farmhouse	Japanese Farmhouse	0.1.1	1.1.2.8	ModdableToolGroups			
 3840055390	Jove.SurvivalBrief		Survival Brief	Survival Brief	0.1.0	1.1.0.0				
 3840122650	ArkonWarrior.DockWorks		DockWorks	DockWorks	0.1.12	1.0.0.0	Harmony	2.4.1		
 3840123096	ArkonWarrior.RoofWorks		RoofWorks	RoofWorks	0.3.10	1.0.0.0	Harmony	2.4.1		
@@ -2563,6 +2573,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3841014535	KnatteAnka.damdecoration_blockdecoration	version-1.1.0	DamDecoration_BlockDecoration	DamDecoration BlockDecoration	1.0.1.0	1.0.7.0			KnatteAnka.damdecoration_decorationextention	
 3841078630	Oiltanker.AroundTheClock	version-1.1	Around The Clock	Around The Clock	1.0.1.0	1.1.1.0	Harmony	2.3.0		
 3841115857	DressYouUp		Dress You Up	Dress You Up	0.7.0	1.0.0.0	Harmony			
+3841117930	Titan.JapaneseHospital		Japanese Hospital	Japanese Hospital	0.1.0	1.1.2.8	ModdableToolGroups			
 3841209176	Jove.ClimbLadder		Climb Ladder	Climb Ladder	0.1.2	1.1.0.0				
 3841322153	CrashCulprit		Crash Culprit	Crash Culprit	0.2.0	1.1.2.8				
 3841333421	KeepInventoryWhenPaused		Keep Inventory When Paused	Keep Inventory When Paused	0.3.0	1.1.2.8				
@@ -2657,3 +2668,4 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3849442481	BeaverNameRoster		Beaver Name Roster	Beaver Names & Titles	1.0.0	1.1.0	TimberUi			
 3849948685	othermod.PowerTurbine		Compact Power Turbine	Compact Power Turbine	0.1.0	1.1.0.0				
 3849965992	Pablo.LuckyTotem		Lucky Totem	Lucky Totem	0.1.0	1.0.0.0				
+3850870162	MaximilianSchwaerzler.HysteresisMod		Sensor Hysteresis	Sensor Hysteresis	1.0.0	1.0.0.0				
